@@ -1,0 +1,5 @@
+{
+  "name": "素材智析工具",
+  "description": "A public tool to parse, clean, and restructure video material Excel sheets locally in the browser.",
+  "requestFramePermissions": []
+}
